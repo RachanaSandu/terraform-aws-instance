@@ -8,3 +8,5 @@ resource "aws_instance" "this" {
 
   tags = var.tags
 }
+
+# module developer should provide readme.MD file, that's why we provide readme.MD file. 
